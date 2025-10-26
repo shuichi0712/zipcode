@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ZipCode - シンプルで高速な郵便番号検索サービス">
+    <title>ZipCode - 郵便番号検索サービス</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>📮 ZipCode</h1>
+            </div>
+            <nav class="nav">
+                <a href="#features">機能</a>
+                <a href="#how-to-use">使い方</a>
+                <a href="#about">について</a>
+                <a href="#contact" class="btn-primary">お問い合わせ</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2 class="hero-title">郵便番号検索を、もっとシンプルに</h2>
+                <p class="hero-description">
+                    ZipCodeは、日本全国の郵便番号を瞬時に検索できる無料サービスです。<br>
+                    住所から郵便番号を、郵便番号から住所を、簡単に検索できます。
+                </p>
+                <div class="hero-search">
+                    <input type="text" placeholder="郵便番号または住所を入力..." class="search-input">
+                    <button class="search-button">検索</button>
+                </div>
+                <p class="hero-note">例: 100-0001 または 東京都千代田区</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title">主な機能</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>高速検索</h3>
+                    <p>最新のデータベース技術により、瞬時に検索結果を表示します。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>高精度</h3>
+                    <p>日本郵便の最新データを使用し、正確な情報を提供します。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3>レスポンシブ</h3>
+                    <p>PC、タブレット、スマートフォンなど、あらゆるデバイスに対応。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🆓</div>
+                    <h3>完全無料</h3>
+                    <p>すべての機能を無料でご利用いただけます。登録も不要です。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔄</div>
+                    <h3>双方向検索</h3>
+                    <p>郵便番号→住所、住所→郵便番号の両方向で検索可能。</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3>安全・安心</h3>
+                    <p>個人情報は一切保存しません。安心してご利用ください。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How to Use Section -->
+    <section id="how-to-use" class="how-to-use">
+        <div class="container">
+            <h2 class="section-title">使い方</h2>
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>検索ボックスに入力</h3>
+                    <p>郵便番号または住所を検索ボックスに入力します。</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>検索ボタンをクリック</h3>
+                    <p>検索ボタンを押すか、Enterキーを押します。</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>結果を確認</h3>
+                    <p>検索結果が瞬時に表示されます。必要に応じてコピーして使用できます。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">ZipCodeについて</h2>
+            <div class="about-content">
+                <p>
+                    ZipCodeは、日本全国の郵便番号を簡単に検索できるウェブサービスです。
+                    ビジネスシーンから日常生活まで、様々な場面で郵便番号が必要になることがあります。
+                </p>
+                <p>
+                    私たちは、そんな時にストレスなく素早く郵便番号を見つけられるよう、
+                    シンプルで使いやすいインターフェースを提供しています。
+                </p>
+                <div class="stats">
+                    <div class="stat-item">
+                        <div class="stat-number">12万+</div>
+                        <div class="stat-label">郵便番号データ</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">0.1秒</div>
+                        <div class="stat-label">平均検索時間</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">無料</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <h2>今すぐ郵便番号を検索</h2>
+            <p>無料で簡単に使えます。登録不要。</p>
+            <button class="btn-large" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+                検索を始める
+            </button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>📮 ZipCode</h3>
+                    <p>シンプルで高速な郵便番号検索サービス</p>
+                </div>
+                <div class="footer-section">
+                    <h4>リンク</h4>
+                    <ul>
+                        <li><a href="#features">機能</a></li>
+                        <li><a href="#how-to-use">使い方</a></li>
+                        <li><a href="#about">について</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>サポート</h4>
+                    <ul>
+                        <li><a href="#">よくある質問</a></li>
+                        <li><a href="#">お問い合わせ</a></li>
+                        <li><a href="#">プライバシーポリシー</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 ZipCode. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
